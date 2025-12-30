@@ -1,0 +1,805 @@
+{
+  "kalyani": {
+    "name": "Kalyani",
+    "tamil_name": "கல்யாணி",
+    "melakarta": 65,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R2", "G3", "M2", "P", "D2", "N3", "S'"],
+    "avarohanam": ["S'", "N3", "D2", "P", "M2", "G3", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "E", "F#", "G", "A", "B"],
+      "D": ["D", "E", "F#", "G#", "A", "B", "C#"],
+      "G": ["G", "A", "B", "C#", "D", "E", "F#"]
+    },
+    "western_mode": "Lydian",
+    "key_derivation": "G Major (5th chord raised)",
+    "vadi": "P",
+    "samvadi": "R2",
+    "characteristic_phrases": [
+      "S R G M P",
+      "P D N S' N D P",
+      "G M D N S'",
+      "S' N D P M G R S",
+      "G R S N. D. P.",
+      "M G R S D. N. S"
+    ],
+    "avoid_phrases": ["G R S direct descent without ornament"],
+    "gamaka_notes": ["R2", "G3", "D2", "N3"],
+    "gamaka_style": "All notes take kampitam (oscillation), especially Ri and Dha",
+    "moods": ["devotional", "majestic", "royal", "celebratory", "festive", "serene"],
+    "rasa": "Shringara (romantic), Bhakti (devotional)",
+    "time_of_day": "evening",
+    "season": "all seasons",
+    "compatible_genres": ["pop", "jazz", "film_score", "cinematic", "devotional", "fusion"],
+    "genre_compatibility_scores": {
+      "pop": 0.9,
+      "synth_pop": 0.85,
+      "cinematic": 0.95,
+      "jazz": 0.9,
+      "jazz_fusion": 0.85,
+      "film_score": 0.95,
+      "devotional": 0.9,
+      "classical": 0.95,
+      "rock": 0.6,
+      "lo_fi": 0.5
+    },
+    "famous_compositions": [
+      "Nidhi Chala Sukhama (Thyagaraja)",
+      "Etavunara (Thyagaraja)",
+      "Swami Naan Undhan Adimai (Film)"
+    ],
+    "suno_style_hints": [
+      "dreamy, cinematic",
+      "Lydian mode feel with raised 4th",
+      "lush, triumphant",
+      "gamaka-like slides on 2nd and 6th"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["veena", "violin", "flute", "mridangam"],
+      "western": ["piano", "strings", "french horn", "harp"],
+      "fusion": ["electric piano", "cello", "synth pads", "light drums"]
+    }
+  },
+  
+  "shankarabharanam": {
+    "name": "Shankarabharanam",
+    "tamil_name": "சங்கராபரணம்",
+    "melakarta": 29,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R2", "G3", "M1", "P", "D2", "N3", "S'"],
+    "avarohanam": ["S'", "N3", "D2", "P", "M1", "G3", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "E", "F", "G", "A", "B"],
+      "D": ["D", "E", "F#", "G", "A", "B", "C#"],
+      "G": ["G", "A", "B", "C", "D", "E", "F#"]
+    },
+    "western_mode": "Ionian (Major Scale)",
+    "key_derivation": "C Major",
+    "vadi": "P",
+    "samvadi": "R2",
+    "characteristic_phrases": [
+      "S R G M P D N S'",
+      "S' N D P M G R S",
+      "P D N S' R' S' N D P",
+      "G M P D N D P M G R S"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["R2", "G3", "D2", "N3"],
+    "gamaka_style": "All natural swaras, bright gamakas",
+    "moods": ["bright", "festive", "serene", "hopeful", "uplifting", "pure"],
+    "rasa": "Veera (heroic), Shanta (peaceful)",
+    "time_of_day": "all times",
+    "season": "all seasons",
+    "compatible_genres": ["pop", "rock", "jazz", "classical", "devotional", "film_score", "folk"],
+    "genre_compatibility_scores": {
+      "pop": 0.95,
+      "rock": 0.8,
+      "jazz": 0.85,
+      "classical": 1.0,
+      "devotional": 0.9,
+      "film_score": 0.9,
+      "folk": 0.85,
+      "edm": 0.7,
+      "lo_fi": 0.6
+    },
+    "famous_compositions": [
+      "Samajavaragamana (Thyagaraja)",
+      "Endaro Mahanubhavulu (Thyagaraja)"
+    ],
+    "suno_style_hints": [
+      "bright, uplifting major feel",
+      "universal hopeful energy",
+      "clear, unaltered scale",
+      "all natural notes"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["veena", "violin", "flute", "mridangam", "ghatam"],
+      "western": ["piano", "acoustic guitar", "strings", "brass"],
+      "fusion": ["piano", "guitar", "bass", "drums", "synth pad"]
+    }
+  },
+  
+  "mohanam": {
+    "name": "Mohanam",
+    "tamil_name": "மோகனம்",
+    "melakarta": null,
+    "parent_melakarta": 29,
+    "arohanam": ["S", "R2", "G3", "P", "D2", "S'"],
+    "avarohanam": ["S'", "D2", "P", "G3", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "E", "G", "A"],
+      "D": ["D", "E", "F#", "A", "B"],
+      "G": ["G", "A", "B", "D", "E"]
+    },
+    "western_mode": "Major Pentatonic",
+    "key_derivation": "C Major Pentatonic",
+    "vadi": "G3",
+    "samvadi": "D2",
+    "characteristic_phrases": [
+      "S R G P D S'",
+      "S' D P G R S",
+      "G P D S' D P",
+      "R G P D P G R S"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["R2", "G3", "D2"],
+    "gamaka_style": "Simple, pure, playful oscillations",
+    "moods": ["simple", "pure", "playful", "joyful", "hook-friendly", "catchy"],
+    "rasa": "Shringara (romantic), Hasya (joyful)",
+    "time_of_day": "all times",
+    "season": "all seasons",
+    "compatible_genres": ["pop", "rock", "edm", "folk", "lo_fi", "film_score"],
+    "genre_compatibility_scores": {
+      "pop": 1.0,
+      "rock": 0.9,
+      "edm": 0.85,
+      "folk": 0.9,
+      "lo_fi": 0.8,
+      "film_score": 0.85,
+      "jazz": 0.7,
+      "devotional": 0.75
+    },
+    "famous_compositions": [
+      "Mohana Rama (Thyagaraja)",
+      "Endhan Nenjil (Film - Ilayaraja)"
+    ],
+    "suno_style_hints": [
+      "pentatonic simplicity",
+      "hook-friendly, catchy riffs",
+      "omits 4th and 7th for purity",
+      "easy to harmonize"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["flute", "violin", "veena"],
+      "western": ["acoustic guitar", "piano", "synth lead"],
+      "fusion": ["electric guitar", "synth pluck", "bass", "drums"]
+    }
+  },
+  
+  "keeravani": {
+    "name": "Keeravani",
+    "tamil_name": "கீரவாணி",
+    "melakarta": 21,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R2", "G2", "M1", "P", "D1", "N2", "S'"],
+    "avarohanam": ["S'", "N2", "D1", "P", "M1", "G2", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "Eb", "F", "G", "Ab", "B"],
+      "D": ["D", "E", "F", "G", "A", "Bb", "C#"]
+    },
+    "western_mode": "Harmonic Minor",
+    "key_derivation": "D minor harmonic",
+    "vadi": "D1",
+    "samvadi": "G2",
+    "characteristic_phrases": [
+      "S R G M P D N S'",
+      "N D P M G R S",
+      "P D N S' N D P M",
+      "G M P D N D P"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["G2", "D1", "N2"],
+    "gamaka_style": "Meditative, lowered Dhaivata creates introspective quality",
+    "moods": ["meditative", "introspective", "dark", "epic", "cinematic", "devotional"],
+    "rasa": "Karuna (sadness), Bhakti (devotion)",
+    "time_of_day": "morning",
+    "season": "all seasons",
+    "compatible_genres": ["rock", "metal", "jazz_fusion", "film_score", "trip_hop", "devotional"],
+    "genre_compatibility_scores": {
+      "rock": 0.9,
+      "metal": 0.85,
+      "prog_rock": 0.9,
+      "jazz_fusion": 0.85,
+      "film_score": 0.95,
+      "trip_hop": 0.8,
+      "devotional": 0.85,
+      "pop": 0.5,
+      "edm": 0.7
+    },
+    "famous_compositions": [
+      "Chakkani Raja (Thyagaraja)",
+      "Jai Ho (A.R. Rahman)"
+    ],
+    "suno_style_hints": [
+      "harmonic minor darkness",
+      "epic, cinematic builds",
+      "lowered 6th creates tension",
+      "Middle-Eastern color"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["violin", "veena", "mridangam"],
+      "western": ["strings", "brass", "electric guitar", "orchestra"],
+      "fusion": ["distorted guitar", "synth pads", "orchestral strings", "epic drums"]
+    }
+  },
+  
+  "kharaharapriya": {
+    "name": "Kharaharapriya",
+    "tamil_name": "கரஹரப்ரியா",
+    "melakarta": 22,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R2", "G2", "M1", "P", "D2", "N2", "S'"],
+    "avarohanam": ["S'", "N2", "D2", "P", "M1", "G2", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "Eb", "F", "G", "A", "Bb"],
+      "D": ["D", "E", "F", "G", "A", "B", "C"]
+    },
+    "western_mode": "Dorian",
+    "key_derivation": "Bb Major / D Dorian",
+    "vadi": "M1",
+    "samvadi": "N2",
+    "characteristic_phrases": [
+      "S R G M P D N S'",
+      "D N S' N D P M G",
+      "G M D N D P M G R S"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["G2", "N2"],
+    "gamaka_style": "Romantic, melancholic with Dorian brightness",
+    "moods": ["romantic", "melancholic", "soulful", "bluesy", "jazzy"],
+    "rasa": "Shringara (romantic), Karuna (pathos)",
+    "time_of_day": "evening",
+    "season": "all seasons",
+    "compatible_genres": ["jazz", "jazz_fusion", "r_and_b", "neo_soul", "rock", "lo_fi"],
+    "genre_compatibility_scores": {
+      "jazz": 0.95,
+      "jazz_fusion": 0.9,
+      "r_and_b": 0.85,
+      "neo_soul": 0.9,
+      "rock": 0.8,
+      "lo_fi": 0.85,
+      "funk": 0.8,
+      "pop": 0.7
+    },
+    "famous_compositions": [
+      "Abheri variations",
+      "Many film songs (Ilayaraja)"
+    ],
+    "suno_style_hints": [
+      "Dorian mode, raised 6th compared to natural minor",
+      "jazzy, soulful quality",
+      "bluesy bends work well",
+      "modal jazz vamps"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["violin", "flute", "veena"],
+      "western": ["rhodes", "sax", "bass", "drums"],
+      "fusion": ["rhodes", "guitar", "bass", "brushed drums", "soft 808s"]
+    }
+  },
+  
+  "hindolam": {
+    "name": "Hindolam",
+    "tamil_name": "ஹிந்தோளம்",
+    "melakarta": null,
+    "parent_melakarta": 20,
+    "arohanam": ["S", "G2", "M1", "D1", "N2", "S'"],
+    "avarohanam": ["S'", "N2", "D1", "M1", "G2", "S"],
+    "western_notes": {
+      "C": ["C", "Eb", "F", "Ab", "Bb"],
+      "D": ["D", "F", "G", "Bb", "C"]
+    },
+    "western_mode": "Minor Pentatonic",
+    "key_derivation": "C minor pentatonic",
+    "vadi": "M1",
+    "samvadi": "N2",
+    "characteristic_phrases": [
+      "S G M D N S'",
+      "S' N D M G S",
+      "G M D N D M G S"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["G2", "D1", "N2"],
+    "gamaka_style": "Swinging, oscillating quality on all notes",
+    "moods": ["warm", "swinging", "chill", "nostalgic", "introspective"],
+    "rasa": "Shringara (romantic), Shanta (peaceful)",
+    "time_of_day": "late night",
+    "season": "all seasons",
+    "compatible_genres": ["lo_fi", "chill", "ambient", "r_and_b", "trip_hop", "neo_soul"],
+    "genre_compatibility_scores": {
+      "lo_fi": 0.95,
+      "chill": 0.95,
+      "ambient": 0.85,
+      "r_and_b": 0.8,
+      "trip_hop": 0.85,
+      "neo_soul": 0.8,
+      "jazz": 0.7,
+      "pop": 0.6
+    },
+    "famous_compositions": [
+      "Gummadi Gummadi (Film)"
+    ],
+    "suno_style_hints": [
+      "minor pentatonic warmth",
+      "5 notes only, omits 2nd and 5th",
+      "chill, atmospheric",
+      "late-night mood"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["flute", "veena"],
+      "western": ["rhodes", "soft synths", "bass"],
+      "fusion": ["rhodes", "tape-warped pads", "vinyl crackle", "soft drums"]
+    }
+  },
+  
+  "natabhairavi": {
+    "name": "Natabhairavi",
+    "tamil_name": "நடபைரவி",
+    "melakarta": 36,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R2", "G2", "M1", "P", "D2", "N2", "S'"],
+    "avarohanam": ["S'", "N2", "D2", "P", "M1", "G2", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "Eb", "F", "G", "A", "Bb"],
+      "D": ["D", "E", "F", "G", "A", "B", "C"]
+    },
+    "western_mode": "Aeolian (Natural Minor)",
+    "key_derivation": "Eb Major / C Natural Minor",
+    "vadi": "D2",
+    "samvadi": "G2",
+    "characteristic_phrases": [
+      "S R G M P D N S'",
+      "S' N D P M G R S",
+      "P D N S' N D P"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["G2", "N2"],
+    "gamaka_style": "Natural minor, introspective gamakas",
+    "moods": ["introspective", "melancholic", "rasa-oriented", "thoughtful"],
+    "rasa": "Karuna (pathos), Shanta (peace)",
+    "time_of_day": "evening/night",
+    "season": "all seasons",
+    "compatible_genres": ["rock", "alt_rock", "lo_fi", "r_and_b", "pop", "ambient"],
+    "genre_compatibility_scores": {
+      "rock": 0.9,
+      "alt_rock": 0.95,
+      "lo_fi": 0.85,
+      "r_and_b": 0.8,
+      "pop": 0.75,
+      "ambient": 0.8,
+      "hip_hop": 0.75,
+      "trap": 0.7
+    },
+    "famous_compositions": [
+      "Many melancholic film songs"
+    ],
+    "suno_style_hints": [
+      "natural minor, Aeolian",
+      "introspective, emotional rock",
+      "6th degree start",
+      "melancholic but not dark"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["violin", "flute", "veena"],
+      "western": ["electric guitar", "piano", "strings"],
+      "fusion": ["guitar", "piano", "bass", "drums", "soft synth"]
+    }
+  },
+  
+  "hamsadhwani": {
+    "name": "Hamsadhwani",
+    "tamil_name": "ஹம்சத்வனி",
+    "melakarta": null,
+    "parent_melakarta": 29,
+    "arohanam": ["S", "R2", "G3", "P", "N3", "S'"],
+    "avarohanam": ["S'", "N3", "P", "G3", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "E", "G", "B"],
+      "G": ["G", "A", "B", "D", "F#"]
+    },
+    "western_mode": "Major Pentatonic + 7th",
+    "key_derivation": "C Major subset",
+    "vadi": "G3",
+    "samvadi": "N3",
+    "characteristic_phrases": [
+      "S R G P N S'",
+      "S' N P G R S",
+      "G P N S' N P G"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["R2", "G3", "N3"],
+    "gamaka_style": "Swan-like grace, smooth glides",
+    "moods": ["auspicious", "bright", "anthemic", "graceful", "pure"],
+    "rasa": "Bhakti (devotional), Shringara (romantic)",
+    "time_of_day": "morning/evening",
+    "season": "all seasons",
+    "compatible_genres": ["devotional", "pop", "classical", "film_score", "ambient"],
+    "genre_compatibility_scores": {
+      "devotional": 0.95,
+      "pop": 0.85,
+      "classical": 0.9,
+      "film_score": 0.85,
+      "ambient": 0.7,
+      "jazz": 0.6
+    },
+    "famous_compositions": [
+      "Vatapi Ganapatim (Muthuswami Dikshitar)",
+      "Opening ceremonies, auspicious occasions"
+    ],
+    "suno_style_hints": [
+      "5 notes, swan-like grace",
+      "bright, auspicious",
+      "anthem energy",
+      "omits 4th and 6th"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["veena", "flute", "nadaswaram"],
+      "western": ["strings", "piano", "brass"],
+      "fusion": ["piano", "strings", "synth pad", "light percussion"]
+    }
+  },
+  
+  "mayamalavagowla": {
+    "name": "Mayamalavagowla",
+    "tamil_name": "மாயாமாளவகௌளை",
+    "melakarta": 15,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R1", "G3", "M1", "P", "D1", "N3", "S'"],
+    "avarohanam": ["S'", "N3", "D1", "P", "M1", "G3", "R1", "S"],
+    "western_notes": {
+      "C": ["C", "Db", "E", "F", "G", "Ab", "B"],
+      "D": ["D", "Eb", "F#", "G", "A", "Bb", "C#"]
+    },
+    "western_mode": "Phrygian Major / Double Harmonic",
+    "key_derivation": "Unique, no direct Western match",
+    "vadi": "R1",
+    "samvadi": "D1",
+    "characteristic_phrases": [
+      "S R G M P D N S'",
+      "G M P D N S'",
+      "N D P M G R S"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["R1", "D1"],
+    "gamaka_style": "Symmetric, serious, lowered 2nd and 6th",
+    "moods": ["serious", "devotional", "foundational", "symmetric", "dramatic"],
+    "rasa": "Bhakti (devotional), Veera (heroic)",
+    "time_of_day": "morning",
+    "season": "all seasons",
+    "compatible_genres": ["classical", "devotional", "film_score", "world_music"],
+    "genre_compatibility_scores": {
+      "classical": 1.0,
+      "devotional": 0.95,
+      "film_score": 0.85,
+      "world_music": 0.8,
+      "rock": 0.5,
+      "pop": 0.4
+    },
+    "famous_compositions": [
+      "First raga taught to students",
+      "Meenakshi Memudam (Muthuswami Dikshitar)"
+    ],
+    "suno_style_hints": [
+      "foundational teaching raga",
+      "lowered 2nd (R1) and 6th (D1)",
+      "symmetric, serious quality",
+      "dramatic tension from semitone intervals"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["veena", "violin", "mridangam"],
+      "western": ["strings", "piano", "oboe"],
+      "fusion": ["strings", "piano", "ethnic percussion"]
+    }
+  },
+  
+  "kamavardhini": {
+    "name": "Kamavardhini",
+    "tamil_name": "காமவர்த்தினி",
+    "melakarta": 51,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R1", "G3", "M2", "P", "D1", "N3", "S'"],
+    "avarohanam": ["S'", "N3", "D1", "P", "M2", "G3", "R1", "S"],
+    "western_notes": {
+      "C": ["C", "Db", "E", "F#", "G", "Ab", "B"]
+    },
+    "western_mode": "No direct equivalent (Lydian b2 b6)",
+    "key_derivation": "Unique chromatic scale",
+    "vadi": "M2",
+    "samvadi": "D1",
+    "characteristic_phrases": [
+      "S R G M P",
+      "G M P D N S'",
+      "S' N D P M G R S"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["R1", "M2", "D1", "N3"],
+    "gamaka_style": "Complex, virtuosic gamakas required",
+    "moods": ["dramatic", "virtuosic", "intense", "complex", "baroque-like"],
+    "rasa": "Raudra (fury), Veera (heroic)",
+    "time_of_day": "afternoon",
+    "season": "all seasons",
+    "compatible_genres": ["classical", "film_score", "prog_rock", "fusion"],
+    "genre_compatibility_scores": {
+      "classical": 0.95,
+      "film_score": 0.9,
+      "prog_rock": 0.85,
+      "fusion": 0.85,
+      "jazz_fusion": 0.8,
+      "pop": 0.3
+    },
+    "famous_compositions": [
+      "Chamber Welcomes Thiyagaraja (Ilayaraja)",
+      "Technically demanding compositions"
+    ],
+    "suno_style_hints": [
+      "raised 4th (M2) + lowered 2nd and 6th",
+      "baroque concerto architecture",
+      "technically audacious",
+      "Ilayaraja-style complexity"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["veena", "violin"],
+      "western": ["classical guitar", "strings", "chamber orchestra"],
+      "fusion": ["classical guitar", "violin", "chamber strings", "mridangam"]
+    }
+  },
+  
+  "nattai": {
+    "name": "Nattai",
+    "tamil_name": "நாட்டை",
+    "melakarta": 36,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R2", "G3", "M1", "P", "D2", "N3", "S'"],
+    "avarohanam": ["S'", "N3", "D2", "P", "M1", "G3", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "E", "F", "G", "A", "B"]
+    },
+    "western_mode": "Similar to Ionian with vakra prayogas",
+    "key_derivation": "C Major with characteristic phrases",
+    "vadi": "G3",
+    "samvadi": "N3",
+    "characteristic_phrases": [
+      "G M P N D N S'",
+      "S' N D P M G R S",
+      "G R S N. D. S"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["G3", "N3"],
+    "gamaka_style": "Radiant, auspicious quality",
+    "moods": ["auspicious", "radiant", "morning", "sacred", "devotional"],
+    "rasa": "Bhakti (devotion)",
+    "time_of_day": "early morning",
+    "season": "Margazhi (Dec-Jan)",
+    "compatible_genres": ["devotional", "classical", "film_score"],
+    "genre_compatibility_scores": {
+      "devotional": 1.0,
+      "classical": 0.95,
+      "film_score": 0.8,
+      "pop": 0.4
+    },
+    "famous_compositions": [
+      "Margazhi Thingal (Thiruvembavai)"
+    ],
+    "suno_style_hints": [
+      "morning raga, sacred quality",
+      "Margazhi month associations",
+      "radiant, temple atmosphere"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["nadaswaram", "veena", "violin"],
+      "western": ["strings", "brass", "organ"],
+      "fusion": ["strings", "synth pad", "soft drums"]
+    }
+  },
+  
+  "todi": {
+    "name": "Todi",
+    "tamil_name": "தோடி",
+    "melakarta": 8,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R1", "G2", "M1", "P", "D1", "N2", "S'"],
+    "avarohanam": ["S'", "N2", "D1", "P", "M1", "G2", "R1", "S"],
+    "western_notes": {
+      "C": ["C", "Db", "Eb", "F", "G", "Ab", "Bb"]
+    },
+    "western_mode": "Dorian with lowered 2nd and 6th",
+    "key_derivation": "No direct match",
+    "vadi": "D1",
+    "samvadi": "G2",
+    "characteristic_phrases": [
+      "S R G M P D N S'",
+      "D N S' N D P",
+      "G M D N D P M G R S"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["R1", "G2", "D1", "N2"],
+    "gamaka_style": "Multiple lowered notes, gamaka-dependent",
+    "moods": ["meditative", "serious", "devotional", "contemplative"],
+    "rasa": "Karuna (pathos), Bhakti (devotion)",
+    "time_of_day": "morning",
+    "season": "all seasons",
+    "compatible_genres": ["classical", "ambient", "devotional", "world_music"],
+    "genre_compatibility_scores": {
+      "classical": 1.0,
+      "ambient": 0.85,
+      "devotional": 0.9,
+      "world_music": 0.8,
+      "jazz": 0.6,
+      "pop": 0.3
+    },
+    "famous_compositions": [
+      "Koluvaiyunnade (Thyagaraja)"
+    ],
+    "suno_style_hints": [
+      "multiple lowered notes",
+      "gamaka-dependent identity",
+      "meditative, serious",
+      "morning devotional"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["veena", "violin", "flute"],
+      "western": ["cello", "oboe", "strings"],
+      "fusion": ["cello", "synth drone", "ambient pads"]
+    }
+  },
+  
+  "charukesi": {
+    "name": "Charukesi",
+    "tamil_name": "சாருகேசி",
+    "melakarta": 26,
+    "parent_melakarta": null,
+    "arohanam": ["S", "R2", "G3", "M1", "P", "D1", "N2", "S'"],
+    "avarohanam": ["S'", "N2", "D1", "P", "M1", "G3", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "E", "F", "G", "Ab", "Bb"]
+    },
+    "western_mode": "Mixolydian b6",
+    "key_derivation": "Major scale with lowered 6th and 7th",
+    "vadi": "G3",
+    "samvadi": "D1",
+    "characteristic_phrases": [
+      "S R G M P D N S'",
+      "G M P D N D P",
+      "P D N S' N D P M G"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["G3", "D1", "N2"],
+    "gamaka_style": "Emotive with major-minor tension",
+    "moods": ["emotive", "bittersweet", "alt-rock", "heartfelt"],
+    "rasa": "Shringara (romantic), Karuna (pathos)",
+    "time_of_day": "evening",
+    "season": "all seasons",
+    "compatible_genres": ["rock", "alt_rock", "pop", "film_score"],
+    "genre_compatibility_scores": {
+      "rock": 0.9,
+      "alt_rock": 0.95,
+      "pop": 0.8,
+      "film_score": 0.85,
+      "jazz": 0.7
+    },
+    "famous_compositions": [
+      "Various film songs"
+    ],
+    "suno_style_hints": [
+      "emotive alt-rock feel",
+      "major 3rd with lowered 6th and 7th",
+      "heartfelt, bittersweet",
+      "sangati-style variations"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["violin", "flute"],
+      "western": ["electric guitar", "piano", "drums"],
+      "fusion": ["guitar", "synth pad", "bass", "drums"]
+    }
+  },
+  
+  "reetigowla": {
+    "name": "Reetigowla",
+    "tamil_name": "ரீதிகௌள",
+    "melakarta": null,
+    "parent_melakarta": 22,
+    "arohanam": ["S", "G2", "R2", "G2", "M1", "N2", "D2", "M1", "P", "N2", "S'"],
+    "avarohanam": ["S'", "N2", "P", "M1", "G2", "R2", "S"],
+    "western_notes": {
+      "C": ["C", "D", "Eb", "F", "G", "A", "Bb"]
+    },
+    "western_mode": "Dorian-based vakra raga",
+    "key_derivation": "Dorian with non-linear movement",
+    "vadi": "M1",
+    "samvadi": "N2",
+    "characteristic_phrases": [
+      "S G R G M N D M P",
+      "N D M P N S'",
+      "S' N P M G R S"
+    ],
+    "avoid_phrases": ["Direct ascent without vakra movement"],
+    "gamaka_notes": ["G2", "M1", "N2"],
+    "gamaka_style": "Vakra (zig-zag) movement essential",
+    "moods": ["melismatic", "restrained elegance", "r&b feel", "sophisticated"],
+    "rasa": "Shringara (romantic)",
+    "time_of_day": "evening",
+    "season": "all seasons",
+    "compatible_genres": ["r_and_b", "jazz", "neo_soul", "alt_r_and_b"],
+    "genre_compatibility_scores": {
+      "r_and_b": 0.9,
+      "alt_r_and_b": 0.95,
+      "neo_soul": 0.9,
+      "jazz": 0.85,
+      "pop": 0.6
+    },
+    "famous_compositions": [
+      "Film songs with sophisticated melodic movement"
+    ],
+    "suno_style_hints": [
+      "vakra (non-linear) essential",
+      "melismatic but restrained",
+      "alt-R&B sophistication",
+      "briga-like flurries in ad-libs"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["violin", "flute"],
+      "western": ["rhodes", "guitar", "bass"],
+      "fusion": ["rhodes", "soft 808s", "silky pads", "clean guitar"]
+    }
+  },
+  
+  "bhairavi": {
+    "name": "Bhairavi",
+    "tamil_name": "பைரவி",
+    "melakarta": null,
+    "parent_melakarta": null,
+    "note": "Hindustani raga, commonly used in Tamil film music",
+    "arohanam": ["S", "R1", "G2", "M1", "P", "D1", "N2", "S'"],
+    "avarohanam": ["S'", "N2", "D1", "P", "M1", "G2", "R1", "S"],
+    "western_notes": {
+      "C": ["C", "Db", "Eb", "F", "G", "Ab", "Bb"]
+    },
+    "western_mode": "Phrygian Major variant",
+    "key_derivation": "No direct match",
+    "vadi": "M1",
+    "samvadi": "S",
+    "characteristic_phrases": [
+      "S R G M P D N S'",
+      "N D P M G R S",
+      "D N S' N D P M"
+    ],
+    "avoid_phrases": [],
+    "gamaka_notes": ["R1", "G2", "D1", "N2"],
+    "gamaka_style": "Two lowered notes (R1, D1), devotional quality",
+    "moods": ["devotional", "morning", "closure", "spiritual"],
+    "rasa": "Bhakti (devotion), Shanta (peace)",
+    "time_of_day": "early morning, or closure of concert",
+    "season": "all seasons",
+    "compatible_genres": ["devotional", "classical", "world_music", "ambient"],
+    "genre_compatibility_scores": {
+      "devotional": 1.0,
+      "classical": 0.95,
+      "world_music": 0.85,
+      "ambient": 0.7,
+      "film_score": 0.75
+    },
+    "famous_compositions": [
+      "Used to conclude Carnatic concerts"
+    ],
+    "suno_style_hints": [
+      "morning raga, closure raga",
+      "devotional, spiritual",
+      "Phrygian-like quality"
+    ],
+    "instrument_recommendations": {
+      "carnatic": ["veena", "violin", "flute", "tampura"],
+      "western": ["cello", "strings", "organ"],
+      "fusion": ["strings", "ambient pads", "soft drums"]
+    }
+  }
+}

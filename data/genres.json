@@ -1,0 +1,363 @@
+{
+  "genres": {
+    "pop": {
+      "name": "Pop / Synth-Pop / Indie",
+      "sub_genres": ["mainstream_pop", "synth_pop", "indie_pop", "dream_pop", "electro_pop"],
+      "bpm_range": [100, 130],
+      "typical_meters": ["4/4"],
+      "tala_mapping": "Adi tala → 4/4",
+      "core_instruments": ["vocals", "acoustic_guitar", "electric_guitar", "piano", "keys", "bass", "drums"],
+      "carnatic_instruments": ["violin", "flute", "veena", "light_mridangam", "kanjira"],
+      "western_only_instruments": ["felt_piano", "synth_pads", "electric_guitar", "bass", "modern_drums"],
+      "compatible_ragas": ["shankarabharanam", "mohanam", "kalyani", "hamsadhwani"],
+      "mood_keywords": ["bright", "uplifting", "catchy", "hook-friendly", "dreamy"],
+      "suno_style_tags": ["pop", "synth-pop", "indie", "bright", "catchy"],
+      "performance_cues": {
+        "verse": "(airy)", 
+        "chorus": "(belted)",
+        "bridge": "(soft breakdown)",
+        "outro": "(soft reprise)"
+      },
+      "emotive_instruments": "Piano arpeggios, soft felt-piano swells, distant reverse-reverb tails, synth pads"
+    },
+    
+    "cinematic_pop": {
+      "name": "Cinematic Pop Ballad",
+      "sub_genres": ["film_pop", "orchestral_pop", "epic_pop"],
+      "bpm_range": [70, 95],
+      "typical_meters": ["4/4", "6/8"],
+      "tala_mapping": "Adi tala → 4/4",
+      "core_instruments": ["vocals", "piano", "strings", "drums"],
+      "carnatic_instruments": ["violin", "flute"],
+      "western_only_instruments": ["felt_piano", "cello_ensemble", "analog_pads", "cinematic_toms", "cymbal_swells"],
+      "compatible_ragas": ["kalyani", "shankarabharanam", "keeravani", "mayamalavagowla"],
+      "mood_keywords": ["intimate", "triumphant", "emotional", "epic", "cinematic"],
+      "suno_style_tags": ["cinematic", "ballad", "orchestral", "epic", "emotional"],
+      "performance_cues": {
+        "intro": "(piano hush)",
+        "verse": "(intimate, sparse)",
+        "chorus": "(belted, big toms)",
+        "bridge": "(instrumental swell)",
+        "outro": "(soft reprise)"
+      },
+      "emotive_instruments": "Felt piano, cello/bass ensemble, electric guitar swells, analog pads, modern drums"
+    },
+    
+    "rock": {
+      "name": "Rock / Pop-Rock / Alt-Rock",
+      "sub_genres": ["pop_rock", "alt_rock", "indie_rock", "raga_rock"],
+      "bpm_range": [90, 140],
+      "typical_meters": ["4/4"],
+      "tala_mapping": "Adi tala → 4/4",
+      "core_instruments": ["electric_guitar", "bass", "drums", "vocals"],
+      "carnatic_instruments": ["violin", "electric_violin", "flute", "nadaswaram", "mridangam_layered"],
+      "western_only_instruments": ["distorted_guitar", "clean_guitar", "bass_guitar", "drum_kit", "synth_pad"],
+      "compatible_ragas": ["mohanam", "keeravani", "natabhairavi", "kharaharapriya", "charukesi"],
+      "mood_keywords": ["driving", "emotional", "tension", "release", "riffs"],
+      "suno_style_tags": ["rock", "alt-rock", "emotional", "driving", "guitar-driven"],
+      "performance_cues": {
+        "intro": "(guitar swells)",
+        "verse": "(restrained)",
+        "chorus": "(full band, powerful)",
+        "bridge": "(quiet breakdown)",
+        "outro": "(fade or explosive)"
+      },
+      "emotive_instruments": "Clean to crunch guitars, bass guitar, drum kit, warm synth pad"
+    },
+    
+    "edm": {
+      "name": "EDM / House / Trance / Future Bass",
+      "sub_genres": ["house", "trance", "future_bass", "progressive", "psytrance"],
+      "bpm_range": [120, 150],
+      "typical_meters": ["4/4"],
+      "tala_mapping": "Adi tala → 4/4 (four-on-the-floor)",
+      "core_instruments": ["synths", "bass", "drums", "fx"],
+      "carnatic_instruments": ["sampled_veena", "flute", "violin_phrase", "mridangam_loops", "kanjira_loops"],
+      "western_only_instruments": ["supersaw_leads", "plucks", "sub_bass", "kicks", "claps", "hats", "fx_sweeps"],
+      "compatible_ragas": ["mohanam", "shankarabharanam", "keeravani", "hindolam"],
+      "mood_keywords": ["energetic", "euphoric", "build", "drop", "loopable"],
+      "suno_style_tags": ["edm", "house", "electronic", "euphoric", "build-drop"],
+      "performance_cues": {
+        "intro": "(ambient build)",
+        "verse": "(minimal)",
+        "chorus": "(drop)",
+        "bridge": "(breakdown, tension)",
+        "outro": "(fade or final drop)"
+      },
+      "emotive_instruments": "Supersaw leads, plucks, sub bass, side-chained pads, risers, sweeps"
+    },
+    
+    "hip_hop": {
+      "name": "Hip-Hop / Trap / R&B",
+      "sub_genres": ["hip_hop", "trap", "r_and_b", "lo_fi_hip_hop"],
+      "bpm_range": [70, 95],
+      "typical_meters": ["4/4"],
+      "tala_mapping": "Adi tala → 4/4",
+      "core_instruments": ["808s", "drum_machines", "pads", "rhodes", "synth_bass", "vocal_chops"],
+      "carnatic_instruments": ["bansuri", "violin", "veena_loops", "mridangam_oneshots", "ghatam_oneshots", "kanjira_oneshots"],
+      "western_only_instruments": ["808s", "trap_drums", "rhodes", "piano", "soft_pads"],
+      "compatible_ragas": ["natabhairavi", "keeravani", "kharaharapriya", "hindolam"],
+      "mood_keywords": ["groove", "mood", "dark", "introspective", "bouncy"],
+      "suno_style_tags": ["hip-hop", "trap", "r&b", "808s", "moody"],
+      "performance_cues": {
+        "intro": "(pad swell)",
+        "verse": "(sparse, rhythmic)",
+        "chorus": "(fuller, melodic)",
+        "bridge": "(breakdown)",
+        "outro": "(fade)"
+      },
+      "emotive_instruments": "808s, drum machines, pads, Rhodes/piano, synth bass, vocal chops"
+    },
+    
+    "jazz": {
+      "name": "Jazz / Jazz-Fusion",
+      "sub_genres": ["jazz", "jazz_fusion", "modal_jazz", "smooth_jazz"],
+      "bpm_range": [80, 140],
+      "typical_meters": ["4/4", "3/4", "5/4", "7/4"],
+      "tala_mapping": "Various, can use odd meters",
+      "core_instruments": ["piano", "upright_bass", "drums", "sax", "trumpet", "guitar"],
+      "carnatic_instruments": ["violin", "mandolin", "flute", "veena", "mridangam"],
+      "western_only_instruments": ["piano", "rhodes", "upright_bass", "brush_drums", "sax", "trumpet"],
+      "compatible_ragas": ["kalyani", "kharaharapriya", "keeravani", "shankarabharanam"],
+      "mood_keywords": ["sophisticated", "improvisational", "modal", "complex_harmony"],
+      "suno_style_tags": ["jazz", "fusion", "modal", "sophisticated", "improv"],
+      "performance_cues": {
+        "intro": "(rubato intro)",
+        "verse": "(swing or straight)",
+        "chorus": "(head)",
+        "bridge": "(solo section)",
+        "outro": "(tag ending)"
+      },
+      "emotive_instruments": "Piano, upright bass, drum kit with brushes, sax, trumpet, guitar"
+    },
+    
+    "lo_fi": {
+      "name": "Lo-Fi / Chill / Ambient",
+      "sub_genres": ["lo_fi", "chill", "ambient", "chillhop", "downtempo"],
+      "bpm_range": [60, 90],
+      "typical_meters": ["4/4"],
+      "tala_mapping": "Slow Adi feel",
+      "core_instruments": ["soft_keys", "rhodes", "vinyl_noise", "simple_drums", "sub_bass"],
+      "carnatic_instruments": ["soft_flute", "muted_violin", "subtle_veena_plucks", "gentle_mridangam", "kanjira_taps"],
+      "western_only_instruments": ["rhodes", "tape_warped_pad", "vinyl_crackle", "soft_drums", "muted_bass"],
+      "compatible_ragas": ["hindolam", "kharaharapriya", "natabhairavi", "mohanam"],
+      "mood_keywords": ["chill", "nostalgic", "warm", "study", "relax"],
+      "suno_style_tags": ["lo-fi", "chill", "ambient", "nostalgic", "warm"],
+      "performance_cues": {
+        "intro": "(vinyl noise, soft entry)",
+        "verse": "(minimal, spacious)",
+        "chorus": "(slightly fuller)",
+        "bridge": "(breakdown, ambient)",
+        "outro": "(fade with crackle)"
+      },
+      "emotive_instruments": "Soft keys, Rhodes, vinyl noise, simple drum loops, sub-bass, tape-warped pads"
+    },
+    
+    "downtempo": {
+      "name": "Downtempo / Trip-Hop",
+      "sub_genres": ["downtempo", "trip_hop", "electronica"],
+      "bpm_range": [70, 100],
+      "typical_meters": ["4/4", "7/8"],
+      "tala_mapping": "Misra Chapu → 7/8 for organic feel",
+      "core_instruments": ["dusty_drums", "moody_bass", "pads", "guitar"],
+      "carnatic_instruments": ["violin", "flute"],
+      "western_only_instruments": ["dusty_drums", "moody_bass", "granular_pads", "tremolo_guitar"],
+      "compatible_ragas": ["keeravani", "hindolam", "natabhairavi", "bhairavi"],
+      "mood_keywords": ["moody", "atmospheric", "dark", "groove", "late-night"],
+      "suno_style_tags": ["downtempo", "trip-hop", "moody", "atmospheric", "dark"],
+      "performance_cues": {
+        "intro": "(pad bloom)",
+        "verse": "(dusty groove)",
+        "chorus": "(wider pads)",
+        "bridge": "(instrumental arps)",
+        "outro": "(fade)"
+      },
+      "emotive_instruments": "Dusty drums, moody bass, granular pads, tremolo guitar, atmospheric textures"
+    },
+    
+    "folk": {
+      "name": "Folk / Acoustic / Singer-Songwriter",
+      "sub_genres": ["folk", "acoustic", "singer_songwriter", "country"],
+      "bpm_range": [80, 130],
+      "typical_meters": ["4/4", "3/4", "6/8"],
+      "tala_mapping": "Various",
+      "core_instruments": ["acoustic_guitar", "upright_bass", "light_percussion", "fiddle", "harmonica"],
+      "carnatic_instruments": ["violin_as_fiddle", "flute", "mandolin", "morsing", "ghatam", "mridangam_folk"],
+      "western_only_instruments": ["acoustic_guitar", "banjo", "upright_bass", "tambourine", "cajon"],
+      "compatible_ragas": ["mohanam", "shankarabharanam", "hamsadhwani", "kharaharapriya"],
+      "mood_keywords": ["acoustic", "storytelling", "earthy", "warm", "rootsy"],
+      "suno_style_tags": ["folk", "acoustic", "singer-songwriter", "warm", "storytelling"],
+      "performance_cues": {
+        "intro": "(guitar fingerpicking)",
+        "verse": "(sparse, intimate)",
+        "chorus": "(fuller, harmonies)",
+        "bridge": "(instrumental break)",
+        "outro": "(soft ending)"
+      },
+      "emotive_instruments": "Acoustic guitar, upright bass, light percussion, fiddle/violin, harmonica"
+    },
+    
+    "devotional": {
+      "name": "Devotional / Bhajan / Spiritual",
+      "sub_genres": ["bhajan", "kirtan", "spiritual", "sacred"],
+      "bpm_range": [60, 100],
+      "typical_meters": ["4/4", "3/4", "6/8"],
+      "tala_mapping": "Adi tala, Rupaka tala",
+      "core_instruments": ["vocals", "harmonium", "keys", "acoustic_guitar", "hand_percussion"],
+      "carnatic_instruments": ["violin", "flute", "veena", "mridangam", "ghatam", "kanjira", "tampura"],
+      "western_only_instruments": ["piano", "soft_pads", "acoustic_guitar", "soft_strings"],
+      "compatible_ragas": ["hamsadhwani", "kalyani", "shankarabharanam", "mayamalavagowla", "bhairavi", "nattai"],
+      "mood_keywords": ["sacred", "spiritual", "peaceful", "meditative", "devotional"],
+      "suno_style_tags": ["devotional", "spiritual", "peaceful", "sacred", "meditative"],
+      "performance_cues": {
+        "intro": "(tampura drone, soft entry)",
+        "verse": "(contemplative)",
+        "chorus": "(uplifting, call-response)",
+        "bridge": "(instrumental meditation)",
+        "outro": "(fade with drone)"
+      },
+      "emotive_instruments": "Vocals, harmonium/keys, tampura drone, soft percussion"
+    },
+    
+    "film_score": {
+      "name": "Film Score / Orchestral / Cinematic",
+      "sub_genres": ["film_score", "orchestral", "cinematic", "neo_classical"],
+      "bpm_range": [50, 140],
+      "typical_meters": ["4/4", "3/4", "6/8", "5/4"],
+      "tala_mapping": "Various",
+      "core_instruments": ["strings", "brass", "woodwinds", "percussion", "piano", "choir"],
+      "carnatic_instruments": ["veena", "violin_solo", "flute", "nadaswaram", "mridangam", "ghatam"],
+      "western_only_instruments": ["full_orchestra", "strings", "brass", "french_horn", "timpani", "piano"],
+      "compatible_ragas": ["kalyani", "shankarabharanam", "keeravani", "mayamalavagowla", "hamsadhwani", "mohanam", "kamavardhini"],
+      "mood_keywords": ["epic", "emotional", "dramatic", "majestic", "triumphant"],
+      "suno_style_tags": ["cinematic", "orchestral", "epic", "film-score", "dramatic"],
+      "performance_cues": {
+        "intro": "(soft strings, building)",
+        "verse": "(theme statement)",
+        "chorus": "(full orchestra)",
+        "bridge": "(tension, development)",
+        "outro": "(resolution or cliffhanger)"
+      },
+      "emotive_instruments": "Full strings, brass section, woodwinds, percussion, piano, choir"
+    },
+    
+    "neo_classical": {
+      "name": "Neo-Classical / Chamber",
+      "sub_genres": ["neo_classical", "chamber", "string_quartet", "solo_piano"],
+      "bpm_range": [50, 90],
+      "typical_meters": ["4/4", "3/4", "6/8"],
+      "tala_mapping": "Slow Adi feel",
+      "core_instruments": ["piano", "strings", "chamber_orchestra"],
+      "carnatic_instruments": ["veena", "violin_solo", "flute"],
+      "western_only_instruments": ["piano", "cello", "string_quartet", "synth_drones"],
+      "compatible_ragas": ["shankarabharanam", "kalyani", "keeravani", "mayamalavagowla", "todi"],
+      "mood_keywords": ["contemplative", "elegant", "emotional", "classical"],
+      "suno_style_tags": ["neo-classical", "chamber", "elegant", "emotional", "classical"],
+      "performance_cues": {
+        "intro": "(solo instrument)",
+        "verse": "(theme development)",
+        "chorus": "(fuller texture)",
+        "bridge": "(contrast section)",
+        "outro": "(resolution, sustain)"
+      },
+      "emotive_instruments": "Piano, cellos, evolving synth drones, string quartet"
+    },
+    
+    "future_bass": {
+      "name": "Future Bass / Indie Electronic",
+      "sub_genres": ["future_bass", "indie_electronic", "color_bass"],
+      "bpm_range": [140, 160],
+      "typical_meters": ["4/4"],
+      "tala_mapping": "Double-time feel",
+      "core_instruments": ["synth_chords", "vocal_chops", "sub_bass", "modern_drums"],
+      "carnatic_instruments": [],
+      "western_only_instruments": ["lush_synth_chords", "vocal_chops", "sub_bass", "future_drums", "risers"],
+      "compatible_ragas": ["hamsadhwani", "mohanam", "shankarabharanam"],
+      "mood_keywords": ["euphoric", "colorful", "energetic", "airy"],
+      "suno_style_tags": ["future-bass", "electronic", "euphoric", "colorful", "airy"],
+      "performance_cues": {
+        "intro": "(ambient, building)",
+        "verse": "(stripped back)",
+        "chorus": "(full drop, wobbles)",
+        "bridge": "(breakdown)",
+        "outro": "(fade or final drop)"
+      },
+      "emotive_instruments": "Lush synth chords, vocal chops, sub bass, modern drums, shimmering risers"
+    },
+    
+    "alt_r_and_b": {
+      "name": "Alt-R&B / Neo-Soul",
+      "sub_genres": ["alt_r_and_b", "neo_soul", "experimental_r_and_b"],
+      "bpm_range": [75, 100],
+      "typical_meters": ["4/4"],
+      "tala_mapping": "Adi feel",
+      "core_instruments": ["rhodes", "soft_808s", "pads", "guitar", "vocals"],
+      "carnatic_instruments": ["violin", "flute"],
+      "western_only_instruments": ["warm_rhodes", "soft_808s", "silky_pads", "clean_guitar"],
+      "compatible_ragas": ["reetigowla", "kharaharapriya", "hindolam", "natabhairavi"],
+      "mood_keywords": ["melismatic", "restrained", "sophisticated", "silky"],
+      "suno_style_tags": ["alt-r&b", "neo-soul", "silky", "sophisticated", "melismatic"],
+      "performance_cues": {
+        "intro": "(rhodes swell)",
+        "verse": "(restrained)",
+        "chorus": "(bloom, fuller)",
+        "bridge": "(breakdown)",
+        "outro": "(ad-libs, fade)"
+      },
+      "emotive_instruments": "Warm Rhodes, soft 808s, silky pads, clean guitar"
+    }
+  },
+  
+  "suno_prompt_templates": {
+    "western_only_directive": "STYLE: Western instruments only; no Indian classical instruments (no veena, mridangam, kanjira, ghatam, tabla, bansuri, shehnai, harmonium, sitar, sarod, Carnatic violin).",
+    
+    "fusion_directive": "STYLE: Carnatic-Western fusion with selective Indian instruments blended with modern production.",
+    
+    "full_carnatic_directive": "STYLE: Traditional Carnatic base with authentic Indian classical instrumentation.",
+    
+    "standard_template": "STYLE: {directive}\nGENRE: {genre} with Carnatic-rooted melody in {raga}\nFEEL: {feel_arc}\nTEMPO: {bpm} BPM\nMETER: {meter} ({tala} feel)\nINSTR: {instruments}\nVOCAL: {vocal_style}\nTAGS: {tags}\n\n{section_structure}",
+    
+    "section_tags": ["[Intro]", "[Verse]", "[Pre-Chorus]", "[Chorus]", "[Bridge]", "[Instrumental]", "[Outro]"],
+    
+    "performance_cues_vocabulary": {
+      "dynamics": ["(soft)", "(loud)", "(building)", "(fading)"],
+      "vocal": ["(airy)", "(belted)", "(whispered)", "(falsetto)", "(chest voice)", "(intimate)", "(powerful)"],
+      "instrumental": ["(instrumental swell)", "(drop)", "(breakdown)", "(guitar solo)", "(piano solo)"],
+      "atmosphere": ["(sparse)", "(full band)", "(ambient)", "(driving)", "(laid back)"]
+    },
+    
+    "gamaka_hints": {
+      "kampitam": "gamaka-like oscillations",
+      "jaru": "gamaka-like slides",
+      "briga": "briga-like quick runs",
+      "sangati": "sangati-style variations each repeat"
+    },
+    
+    "tala_to_meter_mapping": {
+      "adi_tala": "4/4",
+      "rupaka_tala": "3/4",
+      "misra_chapu": "7/8",
+      "khanda_chapu": "5/8",
+      "chathurashra_eka": "4/4"
+    }
+  },
+  
+  "mood_to_raga_mapping": {
+    "happy": ["shankarabharanam", "mohanam", "hamsadhwani"],
+    "sad": ["natabhairavi", "keeravani", "todi"],
+    "romantic": ["kalyani", "kharaharapriya", "charukesi"],
+    "devotional": ["hamsadhwani", "mayamalavagowla", "bhairavi", "nattai"],
+    "epic": ["kalyani", "keeravani", "shankarabharanam"],
+    "chill": ["hindolam", "kharaharapriya", "mohanam"],
+    "dark": ["keeravani", "bhairavi", "todi"],
+    "nostalgic": ["hindolam", "natabhairavi", "kharaharapriya"],
+    "triumphant": ["kalyani", "shankarabharanam", "hamsadhwani"],
+    "meditative": ["todi", "bhairavi", "hindolam"],
+    "playful": ["mohanam", "hamsadhwani"],
+    "intense": ["keeravani", "kamavardhini", "mayamalavagowla"],
+    "bittersweet": ["charukesi", "kharaharapriya", "natabhairavi"],
+    "majestic": ["kalyani", "shankarabharanam"],
+    "mysterious": ["todi", "kamavardhini"],
+    "peaceful": ["mohanam", "hamsadhwani", "shankarabharanam"]
+  }
+}
